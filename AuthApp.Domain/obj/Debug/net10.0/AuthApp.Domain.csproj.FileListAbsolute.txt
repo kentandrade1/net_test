@@ -1,0 +1,12 @@
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/bin/Debug/net10.0/AuthApp.Domain.deps.json
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/bin/Debug/net10.0/AuthApp.Domain.dll
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/bin/Debug/net10.0/AuthApp.Domain.pdb
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/AuthApp.Domain.csproj.AssemblyReference.cache
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/AuthApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/AuthApp.Domain.AssemblyInfoInputs.cache
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/AuthApp.Domain.AssemblyInfo.cs
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/AuthApp.Domain.csproj.CoreCompileInputs.cache
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/AuthApp.Domain.dll
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/refint/AuthApp.Domain.dll
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/AuthApp.Domain.pdb
+/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/obj/Debug/net10.0/ref/AuthApp.Domain.dll

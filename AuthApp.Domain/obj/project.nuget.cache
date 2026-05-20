@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "NMcykwExi3w=",
+  "success": true,
+  "projectFilePath": "/Users/kentandrademunoz/Documents/Projects/AuthApp/AuthApp.Domain/AuthApp.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/kentandrademunoz/.nuget/packages/bcrypt.net-next/4.2.0/bcrypt.net-next.4.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

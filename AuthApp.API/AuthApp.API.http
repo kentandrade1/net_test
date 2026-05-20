@@ -1,0 +1,27 @@
+### Register
+POST http://localhost:5040/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "kent",
+  "email": "kent3@gmail.com",
+  "password": "123456",
+  "roleId": 1
+}
+
+### Login
+POST http://localhost:5040/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "kent3@gmail.com",
+  "password": "123456"
+}
+
+### Profile
+GET http://localhost:5040/api/auth/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM3ODdkMDgzLWQ5YjgtNGYxNS05YmM0LTVhYmQ2NjUyZDNmYyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJrZW50IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoia2VudDNAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzkyNzI0MjcsImlzcyI6IkF1dGhBcHAiLCJhdWQiOiJBdXRoQXBwVXNlcnMifQ.cCMmL7GYSGxPgCQ-33KaB9-wDm1_mfFRsQ84RFFlwFU
+
+### Admin Only
+GET http://localhost:5040/api/auth/admin-only
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM3ODdkMDgzLWQ5YjgtNGYxNS05YmM0LTVhYmQ2NjUyZDNmYyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJrZW50IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoia2VudDNAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NzkyNzI0MjcsImlzcyI6IkF1dGhBcHAiLCJhdWQiOiJBdXRoQXBwVXNlcnMifQ.cCMmL7GYSGxPgCQ-33KaB9-wDm1_mfFRsQ84RFFlwFU

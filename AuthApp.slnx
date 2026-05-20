@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AuthApp.API/AuthApp.API.csproj" />
+  <Project Path="AuthApp.Application/AuthApp.Application.csproj" />
+  <Project Path="AuthApp.Domain/AuthApp.Domain.csproj" />
+  <Project Path="AuthApp.Infrastructure/AuthApp.Infrastructure.csproj" />
+</Solution>
